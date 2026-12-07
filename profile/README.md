@@ -1,3 +1,16 @@
+## Template du fil rouge
+
+- [https://github.com/AAP-26-27/template-filrouge](https://github.com/AAP-26-27/template-filrouge)
+
+
+# TP8
+
+## Support de présentation (identique à celui du TD7)
+- [https://docs.google.com/presentation/d/13n4dB13EAFWZDdEUnmP_X27dZBmRbXoZJSbjXGTJFGI/edit](https://docs.google.com/presentation/d/13n4dB13EAFWZDdEUnmP_X27dZBmRbXoZJSbjXGTJFGI/edit)
+
+## Template du TP8
+- [https://github.com/AAP-26-27/template-tp8](https://github.com/AAP-26-27/template-tp8)
+  
 # TD7
 ## Support de présentation 
 
